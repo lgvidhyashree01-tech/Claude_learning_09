@@ -1,0 +1,14 @@
+What I learned today: 
+1. How to turn a prompt into a working MVP fast using Claude
+2. Iterative development - MVP first, then enhance with Prompt 2 
+3. Version comparison: seeing how small prompt changes = big UX changes
+4. Full workflow: code → test → document → commit → submit
+5. GitHub documentation habit - screenshots + notes + HTML files all in one repo
+
+Tools used:
+*Claude.ai* for code generation + prompt engineering 
+*HTML/CSS/JS* for the NutriScope app 
+*GitHub* for version control + Day9 folder documentation 
+*Markdown* for http://day9.md learnings log
+
+Key insight: Claude doesn’t just write code. It helps you think in “MVP → Improve → Compare” cycles. That’s 10x faster than building blind.
